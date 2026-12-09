@@ -10,7 +10,7 @@
  */
 
 const CONFIG = {
-  FOLDER_ID: '19QZOxTKbLaEyK8Qm8cVTJAKod4R8zDJm',   // Folder Google Drive untuk PDF
+  FOLDER_ID: '1bcDPmmplH2v7q8Xgmwp01xFQ0-6RJFYh',   // Folder Google Drive untuk PDF
   API_KEY: 'AZN-2026-INVOICE',                        // Mesti sama dengan js/config.js
   PREFIX: 'AZN',                                      // Format: AZN/MMYY-001
   SHEET: 'Invoices',
